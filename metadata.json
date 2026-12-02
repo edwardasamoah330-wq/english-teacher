@@ -1,0 +1,6 @@
+{
+  "name": "Robot English Teacher - Miss Robo",
+  "description": "Your Robot English Teacher. Press TALK, ask any question, she answers you directly and corrects your English.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
